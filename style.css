@@ -837,10 +837,19 @@ ul {
     .about-grid,
     .marketing-grid,
     .support-grid,
-    .contact-grid {
+    .contact-grid,
+    .grid-two {
         grid-template-columns: 1fr;
         text-align: center;
         gap: 50px;
+    }
+
+    .marketing-visual {
+        height: 300px;
+    }
+
+    .floating-icons i {
+        font-size: 2.2rem;
     }
 
     .hero-title {
